@@ -3,14 +3,14 @@
 Miniatures PNG transparentes (256×256) de tous les vêtements GTA V par défaut, homme et femme, toutes variantes de texture.
 Générées avec [S4 Clothes Renderer](https://github.com/s4nare/S4-Clothes-Renderer), numéros relevés en jeu avec `clothes_refs`.
 
-**Gamebuild : 3889** (`sv_enforceGameBuild 3889`). Les numéros de drawable correspondent à ce build ; sur un autre build, les DLC ajoutés ou retirés décalent les numéros.
+Un dossier par gamebuild (`sv_enforceGameBuild`) : les DLC ajoutés ou retirés décalent les numéros de drawable, prends le dossier de ton build. Disponible : **3889**.
 
 ## Arborescence
 
 ```
-<sexe>/<catégorie>/<drawable>_<texture>.png
-male/torso2/42_0.png
-female/hair/17_2.png
+<gamebuild>/<sexe>/<catégorie>/<drawable>_<texture>.png
+3889/male/torso2/42_0.png
+3889/female/hair/17_2.png
 ```
 
 | Dossier | Composant | ID |
@@ -37,9 +37,9 @@ female/hair/17_2.png
 ## Utilisation
 
 ```
-https://raw.githubusercontent.com/s4nare/fivem-allclothes-default/main/male/torso2/42_0.png
+https://raw.githubusercontent.com/s4nare/fivem-allclothes-default/main/3889/male/torso2/42_0.png
 ```
 
 ---
 
-Transparent PNG thumbnails (256×256) of every default GTA V clothing item, male and female, every texture variant. **Gamebuild 3889.** Path: `<sex>/<category>/<drawable>_<texture>.png`.
+Transparent PNG thumbnails (256×256) of every default GTA V clothing item, male and female, every texture variant. One folder per gamebuild (available: **3889**). Path: `<gamebuild>/<sex>/<category>/<drawable>_<texture>.png`.
